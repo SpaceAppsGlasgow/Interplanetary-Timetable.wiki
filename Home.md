@@ -2,6 +2,9 @@ Welcome to the Interplanetary-Timetable wiki!
 
 Travel to infinity and beyond 
 
+Link to presentation: https://onedrive.live.com/redir?page=view&resid=ECB355EF4193C775!12486&authkey=!ANx3l24GDefFjIo
+
+Text notes as below
 
 Introduction 
 
@@ -10,7 +13,6 @@ Topic: Transport via solar winds to inter planetary transport gateway and beyond
 Start: Earth 
 
 Finish: Any planet but initially Mars 
-
 
 This will be a phone application where you input your start point and end point which will work out the optimum journey direction and time. Initially we will look at a journey to Mars but will expand to further planets going forward. We are assuming that we are able to use solar or beam driven sails   
 
